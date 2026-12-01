@@ -52,12 +52,11 @@
     .entry-title { margin: 0; font-size: 16px; font-weight: 725; line-height: 1.45; }
     .entry-date { flex-shrink: 0; color: var(--muted); font-size: 13px; font-style: italic; white-space: nowrap; }
     .entry-role { margin: 1px 0 0; font-size: 14px; }
-    .item-list { margin: 10px 0 0; padding-left: 24px; }
-    .item-list li { margin: 7px 0; padding-left: 1px; }
-    .item-list li::marker { font-size: .82em; }
-    .nested-list { list-style: none; padding-left: 26px; margin: 5px 0 0; }
-    .nested-list li { position: relative; padding-left: 15px; margin: 4px 0; }
-    .nested-list li::before { content: "–"; position: absolute; left: 0; }
+    .item-list { list-style: none; margin: 10px 0 0; padding-left: 18px; }
+    .item-list li { position: relative; margin: 8px 0; padding-left: 0; }
+    .item-list li::before { content: "-"; position: absolute; left: -16px; }
+    .nested-list { list-style: none; padding-left: 20px; margin: 8px 0 0; }
+    .nested-list li { margin: 8px 0; }
     .pub-list { display: grid; gap: 15px; }
     .pub-row { display: grid; grid-template-columns: 115px minmax(0, 1fr); gap: 16px; }
     .pub-venue { color: var(--muted); font-size: 13px; white-space: nowrap; padding-top: 2px; }
@@ -89,8 +88,8 @@
       .pub-venue { padding-top: 0; }
       .award-list { gap: 15px; }
       .skill { grid-template-columns: 1fr; gap: 0; }
-      .item-list { padding-left: 20px; }
-      .nested-list { padding-left: 3px; }
+      .item-list { padding-left: 18px; }
+      .nested-list { padding-left: 18px; }
     }
     @media screen and (max-width: 410px) {
       .page { padding: 26px 18px; }
@@ -103,17 +102,21 @@
       @page { size: A4; margin: 12mm 15mm; }
       body { background: white; color: #111; font-size: 10pt; line-height: 1.3; print-color-adjust: exact; }
       .page { max-width: none; margin: 0; padding: 0; box-shadow: none; }
-      .header { margin-bottom: 16px; }
-      .name { font-size: 30pt; }
-      .cv-section { margin-top: 14px; }
+      .header { margin-bottom: 12px; }
+      .name { font-size: 30pt; margin-bottom: 8px; }
+      .cv-section { margin-top: 12px; }
+      #work-experience, #teaching-experience, #honors-and-awards, #skills, #student-club-activities { margin-top: 26px; }
       .section-heading { font-size: 15pt; margin-bottom: 7px; }
       .entry { margin-bottom: 9px; }
-      .entry-title { font-size: 11pt; }
+      .entry-title { font-size: 11pt; line-height: 1.35; }
+      .pub-title { line-height: 1.35; }
       .entry-date, .pub-venue, .award-date { font-size: 9pt; }
       .entry-role, .pub-authors, .pub-title, .award-title, .award-description { font-size: 9.6pt; }
-      .item-list { margin-top: 6px; }
-      .item-list li { margin: 3px 0; }
-      .pub-list, .award-list { gap: 7px; }
+      .item-list, .nested-list { margin-top: 5px; }
+      .item-list li, .nested-list li { margin: 5px 0; }
+      .pub-list { gap: 7px; }
+      .award-list { gap: 10px; }
+      .skills { gap: 11px; }
       .entry, .pub-row, .award, .skill { break-inside: avoid; }
       .section-heading, .entry-header, .entry-role { break-after: avoid; }
       .footer { display: none; }
@@ -187,7 +190,7 @@
           </li>
           <li>Customer Behavior and Handover Interactions in Robot Delivery (co-first author, HRI ’27)<br>Analyzed commercial robot delivery data to examine how customer behavior and operational conditions shape handover interactions</li>
           <li>Design Guidelines for AI-Generated Personalized Storybooks (IEEE IRI ’26)<br>Conducted user interviews and surveys, and performed qualitative analysis to inform guideline development</li>
-          <li>WhiteCane: Robot-Assisted Navigation for People with Visual Impairments<br>Developed a user interface for a VLM-based indoor–outdoor robotic navigation system</li>
+          <li>WhiteCane: Robot-Assisted Navigation for People with Visual Impairments<br>Developed a user interface for a VLM-based robotic navigation system for indoor and outdoor environments</li>
         </ul>
       </article>
       <article class="entry">
