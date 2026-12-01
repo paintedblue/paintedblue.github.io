@@ -76,7 +76,7 @@
     .skill dt { font-weight: 730; }
     .skill dd { margin: 0; }
     .footer { border-top: 1px solid #eceef0; margin-top: 33px; padding-top: 14px; text-align: center; font-size: 11px; letter-spacing: .09em; text-transform: uppercase; color: #777f88; }
-    @media (max-width: 750px) {
+    @media screen and (max-width: 750px) {
       body { background: #fff; font-size: 14.5px; }
       .page { margin: 0; padding: 35px 25px 32px; box-shadow: none; }
       .header { margin-bottom: 26px; }
@@ -92,7 +92,7 @@
       .item-list { padding-left: 20px; }
       .nested-list { padding-left: 3px; }
     }
-    @media (max-width: 410px) {
+    @media screen and (max-width: 410px) {
       .page { padding: 26px 18px; }
       .contact { gap: 0 6px; }
       .contact .divider { display: none; }
@@ -101,20 +101,21 @@
     }
     @media print {
       @page { size: A4; margin: 14mm 15mm; }
-      body { background: white; color: #111; font-size: 10.3pt; line-height: 1.38; print-color-adjust: exact; }
+      body { background: white; color: #111; font-size: 10pt; line-height: 1.3; print-color-adjust: exact; }
       .page { max-width: none; margin: 0; padding: 0; box-shadow: none; }
-      .header { margin-bottom: 20px; }
+      .header { margin-bottom: 16px; }
       .name { font-size: 30pt; }
-      .cv-section { margin-top: 19px; }
-      .section-heading { font-size: 15pt; margin-bottom: 9px; }
-      .entry { margin-bottom: 12px; }
+      .cv-section { margin-top: 14px; }
+      .section-heading { font-size: 15pt; margin-bottom: 7px; }
+      .entry { margin-bottom: 9px; }
       .entry-title { font-size: 11pt; }
       .entry-date, .pub-venue, .award-date { font-size: 9pt; }
       .entry-role, .pub-authors, .pub-title, .award-title, .award-description { font-size: 9.6pt; }
       .item-list { margin-top: 6px; }
-      .item-list li { margin: 4px 0; }
-      .pub-list, .award-list { gap: 9px; }
+      .item-list li { margin: 3px 0; }
+      .pub-list, .award-list { gap: 7px; }
       .entry, .pub-row, .award, .skill { break-inside: avoid; }
+      .section-heading, .entry-header, .entry-role { break-after: avoid; }
       .footer { display: none; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
