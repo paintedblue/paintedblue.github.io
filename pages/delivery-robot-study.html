@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Arrival Is Not Delivery: How Customers, Road Users, and Remote Operators Accomplish Robot Delivery Handover | Young Chang</title>
+    <title>Arrival Is Not Delivery: How Customers, Road Users, and Teleoperators Accomplish Robot Delivery Handover | Young Chang</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🌱%3C/text%3E%3C/svg%3E" />
     <link rel="stylesheet" href="../styles.css" />
   </head>
@@ -22,9 +22,9 @@
         <section class="detail-header">
           <a class="back-link" href="../index.html#research">Back to research</a>
           <p class="kicker">2026.04–2026.09</p>
-          <h1 class="delivery-study-title">Arrival Is Not Delivery: How Customers, Road Users, and Remote Operators Accomplish Robot Delivery Handover</h1>
+          <h1 class="delivery-study-title">Arrival Is Not Delivery: How Customers, Road Users, and Teleoperators Accomplish Robot Delivery Handover</h1>
           <p class="authors">Oksu Song<sup>*</sup>, <strong class="author-self">Young Chang</strong><sup>*</sup>, Uran Oh</p>
-          <p class="authors">* Co-first authors · HRI 2027 · Full paper · Conditionally accepted</p>
+          <p class="authors">* Co-first authors · HRI 2027 · Full paper · Accepted</p>
           <div class="detail-meta">
             <span>Human–robot interaction</span>
             <span>Delivery services</span>
@@ -32,25 +32,57 @@
         </section>
 
         <figure class="detail-figure project-teaser delivery-robot-teaser">
-          <img class="detail-image" src="../figure/delivery-robot-interactions.png" alt="Illustrated examples of customer responses to delivery robots" loading="eager" width="2172" height="724" />
+          <img class="detail-image" src="../figure/delivery-robot-teaser.png" alt="Paper teaser showing six observed customer behaviors: welcoming, photography, curiosity, surprise, politeness, and disappointment" loading="eager" width="3108" height="969" />
         </figure>
 
         <section class="detail-section">
           <h2>Overview</h2>
           <div class="detail-body">
-            <p>I studied how people encounter, interpret, and interact with delivery robots in everyday service settings. Working with data from a commercial robot delivery service, I examined these encounters from the perspective of the people using and sharing spaces with robots.</p>
-            <p>My focus was on understanding human behavior in context: how people make sense of a robot's presence, respond during an interaction, and navigate the practical demands of receiving a delivery. Through qualitative analysis, I sought to inform the design of more understandable and usable robot services.</p>
+            <p>A delivery robot reaching its destination does not mean the delivery is complete. Customers still need to find the robot, understand when to approach, unlock its compartment, and retrieve their items, often while sharing the space with other people and vehicles.</p>
+            <p>We examined how this final handover unfolds in a commercial delivery service, connecting customer behavior with robot states and teleoperator support. The study shows how successful delivery depends on coordination among customers, robots, surrounding road users, and the people supporting the service remotely.</p>
           </div>
         </section>
 
         <section class="detail-section">
           <h2>My Role</h2>
           <div class="detail-body">
-            <p>As co-first author, I contributed qualitative and thematic analysis, along with the interpretation and synthesis of findings.</p>
+            <p>As co-first author, I helped translate everyday delivery encounters into an account of where handover breaks down and how design can better support it. My work connected the coding of observation records with the interpretation of findings and the development of design implications.</p>
             <ul>
-              <li><strong>Qualitative &amp; Thematic Analysis.</strong> I analyzed the service data, identified recurring patterns, and developed themes describing people's interactions with robots.</li>
-              <li><strong>Interpretation &amp; Synthesis.</strong> I interpreted the themes in context and synthesized them into research insights about everyday human–robot interaction.</li>
+              <li><strong>Building a shared coding framework.</strong> I worked with my co-author to reach agreement on the codebook for the 928-record dataset and applied the agreed framework to code delivery encounters.</li>
+              <li><strong>Interpreting interaction in context.</strong> I helped explain how customer actions, robot behavior, and operational support fit together across the handover process.</li>
+              <li><strong>Connecting findings to design.</strong> I contributed design implications for clearer interaction cues, recovery from handover difficulties, and procedures that adapt to real-world conditions.</li>
             </ul>
+          </div>
+        </section>
+
+        <section class="detail-section">
+          <h2>Study Approach</h2>
+          <div class="detail-body">
+            <p>We analyzed 928 delivery orders with customer observation records, drawn from 6,630 orders collected over 15 months. Teleoperators had documented these encounters as part of their everyday work, capturing customer behavior, handover difficulties, surrounding conditions, and their own interventions.</p>
+            <p>Qualitative content analysis linked these observations with order-level operational logs to examine the journey from arrival and customer encounter through compartment access and retrieval. We also interviewed a UX practitioner responsible for the service to discuss the practical feasibility of the design implications.</p>
+          </div>
+        </section>
+
+        <section class="detail-section">
+          <h2>Key Findings</h2>
+          <div class="detail-body">
+            <ul>
+              <li><strong>Engagement was part of everyday delivery.</strong> Social, affective, or exploratory behavior was recorded in 40.5% of orders. In the 746 early or delayed arrivals with a classified user group, customers showing engagement had fewer recorded handover difficulties than those interacting only to retrieve their items (7.3% vs. 16.5%). This association does not establish that engagement prevents difficulties.</li>
+              <li><strong>Compartment access was the main point of friction.</strong> Of 99 cases with recorded handover difficulties, 90.9% involved accessing the compartment. Guidance and operational support helped customers recover; all but one of these 99 cases ended in successful retrieval.</li>
+              <li><strong>Handover required ongoing coordination.</strong> In 56 cases, customers approached before the robot finished turning into position. Teleoperators adjusted robot movement or the handover location as customer actions and surrounding traffic changed the expected sequence.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="detail-section">
+          <h2>Design Implications</h2>
+          <div class="detail-body">
+            <ul>
+              <li><strong>Make the next action clear.</strong> Pair each robot state with a concrete instruction, keep robot and phone guidance consistent, and visibly mark where customers should interact.</li>
+              <li><strong>Offer specific recovery paths.</strong> Distinguish authentication problems, compartment-opening difficulties, interrupted turns, and technical faults, and provide an appropriate next step for each.</li>
+              <li><strong>Adapt the handover procedure.</strong> Reassess when and where retrieval should happen as customers approach or traffic changes, communicating revised actions and involving teleoperators when needed.</li>
+            </ul>
+            <p>These directions are proposals grounded in the observed encounters and practitioner feedback; their effectiveness remains to be evaluated in the field.</p>
           </div>
         </section>
       </main>
